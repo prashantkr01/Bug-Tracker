@@ -93,19 +93,6 @@ The frontend will start on **http://localhost:5173**.
 
 ---
 
-## 🔐 Demo Credentials
-
-| Role  | Email                   | Password |
-| ----- | ----------------------- | -------- |
-| Admin | admin@bugtracker.com    | admin123 |
-| Dev   | john@bugtracker.com     | dev123   |
-| User  | alice@bugtracker.com    | user123  |
-| User  | bob@bugtracker.com      | user123  |
-
-> These are auto-created when the database is empty (via `DataSeeder.java`).
-
----
-
 ## 👥 User Roles
 
 ### User (Reporter)
